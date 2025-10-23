@@ -1,0 +1,68 @@
+﻿// Mixins SCSS avancés
+@mixin responsive() {
+  @if  == sm {
+    @media (max-width: 576px) { @content; }
+  }
+  @if  == md {
+    @media (max-width: 768px) { @content; }
+  }
+  @if  == lg {
+    @media (max-width: 992px) { @content; }
+  }
+  @if  == xl {
+    @media (max-width: 1200px) { @content; }
+  }
+}
+
+@mixin dark-mode {
+  @media (prefers-color-scheme: dark) {
+    @content;
+  }
+}
+
+@mixin reduce-motion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin grid-auto-fit(-width) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(-width, 1fr));
+  gap: var(--spacing-lg);
+}
+
+@mixin container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+  
+  @media (max-width: 768px) {
+    padding: 0 var(--spacing-md);
+  }
+}
+
+@mixin card {
+  background: white;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--spacing-lg);
+  transition: all var(--transition-normal);
+  
+  &:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+  }
+}

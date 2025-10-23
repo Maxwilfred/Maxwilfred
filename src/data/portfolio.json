@@ -1,0 +1,99 @@
+{
+  "personal": {
+    "name": "DJASRANGUÉ G. Maxwellfred",
+    "title": "Chef de Projet Digital en devenir",
+    "description": "Développeur passionné spécialisé en web et mobile. Avec une licence en ingénierie de conception et développement d'applications, et plusieurs projets à mon actif, je crée des solutions innovantes. Rigoureux et engagé, je vise à transformer des idées en applications utiles et esthétiques.",
+    "contact": {
+      "phone": "+212624291947",
+      "email": "d.maxwilfredbl@gmail.com",
+      "address": "N° 59 RUE CADI AYAD I Settat Maroc",
+      "github": "https://github.com/Maxwilfred"
+    },
+    "languages": [
+      { "name": "Français", "level": 95, "proficiency": "Excellent" },
+      { "name": "Anglais", "level": 70, "proficiency": "Intermédiaire" },
+      { "name": "Arabe", "level": 30, "proficiency": "Débutant" },
+      { "name": "Espagnol", "level": 20, "proficiency": "Débutant" }
+    ]
+  },
+  "education": [
+    {
+      "period": "2024-2026",
+      "degree": "MASTER PROFESSIONNEL EN TRANSFORMATION DIGITALE",
+      "institution": "ECOLE NATIONALE DES SCIENCES APPLIQUÉES DE KENITRA"
+    },
+    {
+      "period": "2021-2022",
+      "degree": "LICENCE UNIVERSITAIRE PROFESSIONNELLE EN INGÉNIERIE DE CONCEPTION ET DÉVELOPPEMENT D'APPLICATION",
+      "institution": "UNIVERSITE HASSAN 1er"
+    },
+    {
+      "period": "2019-2021",
+      "degree": "DIPLÔME DE TECHNICIEN SPÉCIALISÉ EN DÉVELOPPEMENT INFORMATIQUE",
+      "institution": "INSTITUT SPÉCIALISÉ DE TECHNOLOGIE APPLIQUEE"
+    },
+    {
+      "period": "2018-2019",
+      "degree": "COURS PRÉPARATOIRE D'ACCÈS AUX GRANDES ÉCOLES",
+      "institution": "COMPLEXE HOSPITALO-UNIVERSITAIRE LE BON SAMARITAIN"
+    },
+    {
+      "period": "2017-2018",
+      "degree": "BACCALAURÉAT SCIENTIFIQUE SÉRIE D, MENTION BIEN",
+      "institution": "LYCÉE AHMED MANGUE"
+    }
+  ],
+  "experience": [
+    {
+      "period": "Juillet 2024 - Octobre 2024",
+      "position": "Téléconseiller",
+      "company": "Teleperformance - Casablanca",
+      "tags": ["Service client", "Centre d'appels"]
+    },
+    {
+      "period": "Juillet 2023 - Mars 2024",
+      "position": "Responsable Achat et Administrateur Site Web",
+      "company": "SEMBACO SARL",
+      "tags": ["Gestion", "Développement web", "Administration"]
+    },
+    {
+      "period": "Mars 2023 - Avril 2023",
+      "position": "Stagiaire",
+      "company": "UNO AVIATION",
+      "tags": ["Stage", "Développement"]
+    },
+    {
+      "period": "Mars 2021 - Juin 2021",
+      "position": "Stagiaire",
+      "company": "Auto Entrepreneurs Redouane Radi",
+      "tags": ["Stage", "Développement web"]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Développement Web Frontend",
+      "issuer": "Coursera"
+    },
+    {
+      "name": "Développement Web Backend",
+      "issuer": "Coursera"
+    }
+  ],
+  "projects": {
+    "featured": [
+      {
+        "name": "Devoria Tech",
+        "description": "Agence de développement web et mobile - Site officiel",
+        "technologies": ["Vue.js", "JavaScript", "SCSS"],
+        "githubUrl": "https://github.com/Maxwilfred/devoria-tech",
+        "liveUrl": "https://devoria-tech.com",
+        "image": "/assets/images/projects/devoria-tech.jpg"
+      }
+    ],
+    "stats": {
+      "totalRepos": 11,
+      "totalStars": 0,
+      "totalForks": 0
+    }
+  }
+}

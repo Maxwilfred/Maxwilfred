@@ -1,0 +1,34 @@
+{
+  "technical": {
+    "frontend": [
+      { "name": "HTML/CSS", "level": 90, "category": "frontend" },
+      { "name": "JavaScript", "level": 85, "category": "frontend" },
+      { "name": "React", "level": 80, "category": "frontend" },
+      { "name": "Vue.js", "level": 75, "category": "frontend" }
+    ],
+    "backend": [
+      { "name": "PHP", "level": 80, "category": "backend" },
+      { "name": "Python", "level": 75, "category": "backend" },
+      { "name": "Laravel", "level": 70, "category": "backend" },
+      { "name": "Node.js", "level": 65, "category": "backend" }
+    ]
+  },
+  "professional": [
+    "Résolution efficace des problèmes techniques",
+    "Apprentissage constant des nouvelles technologies",
+    "Organisation et production de code propre",
+    "Gestion de projet agile",
+    "Travail en équipe",
+    "Communication technique"
+  ],
+  "tools": [
+    "Git & GitHub",
+    "VS Code",
+    "Figma",
+    "Postman",
+    "MySQL",
+    "Docker",
+    "Webpack",
+    "NPM/Yarn"
+  ]
+}
